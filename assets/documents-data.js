@@ -11,7 +11,7 @@
 // ============================================================
 
 const PDFS = [
-  { title: "Academic Curriculum Vitae",       file: "files/images/academic-cv(2).pdf",     category: "CV",         note: "Updated 2026" },
+  { title: "Academic Curriculum Vitae",       file: "files/images/academic-cv (2).pdf",     category: "CV",         note: "Updated 2026" },
   { title: "Europass CV",                     file: "files/images/Rimi_Moni_cv.pdf",     category: "CV",         note: "Standardized format" },
   { title: "B.Sc. Degree Certificate",        file: "files/images/bsc-certificate.pdf", category: "Certificate", note: "Canadian University of Bangladesh" },
   { title: "B.Sc. Undergraduate Thesis",      file: "files/images/thesis.pdf",          category: "Paper",      note: "Final Year Thesis" },
